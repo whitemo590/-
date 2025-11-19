@@ -1,0 +1,5 @@
+{
+  "name": "AlgoViz Pro",
+  "description": "一个高性能、交互式的算法可视化平台，支持排序、搜索和图算法，并提供详细的教育解析。",
+  "requestFramePermissions": []
+}
